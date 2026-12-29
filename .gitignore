@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment configuration with credentials
+.env
+env
+
+# Logs and runtime artifacts
+logs/
+*.log
+paper_trades.json
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

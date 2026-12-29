@@ -1,0 +1,41 @@
+{
+  "mode": "LIVE",
+  "updated_at": "2026-10-21T12:28:58.812961",
+  "active_symbol": "INFY",
+  "current_position": 10,
+  "avg_entry_price": 3800.5,
+  "highest_price": 3800.5,
+  "stop_limit_price": 0.0,
+  "realized_pnl": 0.0,
+  "total_trades": 2,
+  "trades": [
+    {
+      "order_id": "2112795899989106688",
+      "timestamp": "2026-10-21 12:09:31",
+      "mode": "LIVE",
+      "symbol": "JAICORPLTD",
+      "exchange": "NSE",
+      "action": "SELL",
+      "quantity": 1,
+      "status": "COMPLETE",
+      "fill_price": 95.21,
+      "product": "MIS",
+      "rejection_reason": "",
+      "current_position": -1
+    },
+    {
+      "order_id": "ORDER-12345",
+      "timestamp": "2026-10-21 12:28:58",
+      "mode": "LIVE",
+      "symbol": "INFY",
+      "exchange": "NSE",
+      "action": "BUY",
+      "quantity": 10,
+      "status": "COMPLETE",
+      "fill_price": 3800.5,
+      "product": "MIS",
+      "rejection_reason": "",
+      "current_position": 10
+    }
+  ]
+}

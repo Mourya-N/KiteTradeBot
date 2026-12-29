@@ -1,0 +1,27 @@
+{
+  "mode": "PAPER",
+  "updated_at": "2026-10-21T12:28:58.303360",
+  "active_symbol": "INFY",
+  "current_position": 10,
+  "avg_entry_price": 1500.0,
+  "highest_price": 1500.0,
+  "stop_limit_price": 0.0,
+  "realized_pnl": 0.0,
+  "total_trades": 1,
+  "trades": [
+    {
+      "order_id": "SIM-FF6801F1",
+      "timestamp": "2026-10-21 12:28:58",
+      "mode": "PAPER",
+      "symbol": "INFY",
+      "exchange": "NSE",
+      "action": "BUY",
+      "quantity": 10,
+      "fill_price": 1500.0,
+      "product": "MIS",
+      "current_position": 10,
+      "trade_pnl": 0.0,
+      "total_realized_pnl": 0.0
+    }
+  ]
+}

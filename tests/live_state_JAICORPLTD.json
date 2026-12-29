@@ -1,0 +1,27 @@
+{
+  "mode": "LIVE",
+  "updated_at": "2026-10-21T12:28:59.326410",
+  "active_symbol": "JAICORPLTD",
+  "current_position": 25,
+  "avg_entry_price": 950.0,
+  "highest_price": 0.0,
+  "stop_limit_price": 0.0,
+  "realized_pnl": 0.0,
+  "total_trades": 1,
+  "trades": [
+    {
+      "order_id": "2112795899989106688",
+      "timestamp": "2026-10-21 12:09:31",
+      "mode": "LIVE",
+      "symbol": "JAICORPLTD",
+      "exchange": "NSE",
+      "action": "SELL",
+      "quantity": 1,
+      "status": "COMPLETE",
+      "fill_price": 95.21,
+      "product": "MIS",
+      "rejection_reason": "",
+      "current_position": -1
+    }
+  ]
+}

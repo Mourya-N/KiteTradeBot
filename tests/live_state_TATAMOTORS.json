@@ -1,0 +1,55 @@
+{
+  "mode": "LIVE",
+  "updated_at": "2026-10-21T12:28:58.276972",
+  "active_symbol": "TATAMOTORS",
+  "current_position": 0,
+  "avg_entry_price": 0.0,
+  "highest_price": 0.0,
+  "stop_limit_price": 0.0,
+  "realized_pnl": 0.0,
+  "total_trades": 3,
+  "trades": [
+    {
+      "order_id": "2112795899989106688",
+      "timestamp": "2026-10-21 12:09:31",
+      "mode": "LIVE",
+      "symbol": "JAICORPLTD",
+      "exchange": "NSE",
+      "action": "SELL",
+      "quantity": 1,
+      "status": "COMPLETE",
+      "fill_price": 95.21,
+      "product": "MIS",
+      "rejection_reason": "",
+      "current_position": -1
+    },
+    {
+      "order_id": "ORDER-BUY-001",
+      "timestamp": "2026-10-21 12:28:57",
+      "mode": "LIVE",
+      "symbol": "TATAMOTORS",
+      "exchange": "NSE",
+      "action": "BUY",
+      "quantity": 10,
+      "status": "COMPLETE",
+      "fill_price": 950.0,
+      "product": "MIS",
+      "rejection_reason": "",
+      "current_position": 10
+    },
+    {
+      "order_id": "ORDER-SELL-002",
+      "timestamp": "2026-10-21 12:28:58",
+      "mode": "LIVE",
+      "symbol": "TATAMOTORS",
+      "exchange": "NSE",
+      "action": "SELL",
+      "quantity": 10,
+      "status": "COMPLETE",
+      "fill_price": 965.0,
+      "product": "MIS",
+      "rejection_reason": "",
+      "current_position": 0
+    }
+  ]
+}

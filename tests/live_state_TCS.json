@@ -1,0 +1,27 @@
+{
+  "mode": "LIVE",
+  "updated_at": "2026-10-21T12:28:59.320715",
+  "active_symbol": "TCS",
+  "current_position": 0,
+  "avg_entry_price": 0.0,
+  "highest_price": 0.0,
+  "stop_limit_price": 0.0,
+  "realized_pnl": 0.0,
+  "total_trades": 1,
+  "trades": [
+    {
+      "order_id": "ORDER-REJECTED-1",
+      "timestamp": "2026-10-21 12:28:59",
+      "mode": "LIVE",
+      "symbol": "TCS",
+      "exchange": "NSE",
+      "action": "BUY",
+      "quantity": 100,
+      "status": "REJECTED",
+      "fill_price": 3850.0,
+      "product": "MIS",
+      "rejection_reason": "Insufficient funds in account",
+      "current_position": 0
+    }
+  ]
+}

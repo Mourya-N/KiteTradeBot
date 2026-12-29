@@ -1,0 +1,41 @@
+{
+  "mode": "PAPER",
+  "updated_at": "2026-10-21T12:28:59.324307",
+  "active_symbol": "TCS",
+  "current_position": 0,
+  "avg_entry_price": 0.0,
+  "highest_price": 0.0,
+  "stop_limit_price": 0.0,
+  "realized_pnl": 50.0,
+  "total_trades": 2,
+  "trades": [
+    {
+      "order_id": "SIM-4DDD7DD6",
+      "timestamp": "2026-10-21 12:28:59",
+      "mode": "PAPER",
+      "symbol": "TCS",
+      "exchange": "NSE",
+      "action": "BUY",
+      "quantity": 5,
+      "fill_price": 100.0,
+      "product": "MIS",
+      "current_position": 5,
+      "trade_pnl": 0.0,
+      "total_realized_pnl": 0.0
+    },
+    {
+      "order_id": "SIM-0FF67108",
+      "timestamp": "2026-10-21 12:28:59",
+      "mode": "PAPER",
+      "symbol": "TCS",
+      "exchange": "NSE",
+      "action": "SELL",
+      "quantity": 5,
+      "fill_price": 110.0,
+      "product": "MIS",
+      "current_position": 0,
+      "trade_pnl": 50.0,
+      "total_realized_pnl": 50.0
+    }
+  ]
+}
